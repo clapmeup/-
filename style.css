@@ -1,0 +1,49 @@
+html, body {
+    margin: 0;
+    padding: 0;
+    background-color: black;
+    color: white;
+}
+p {
+    text-align: center;
+}
+body {
+    background: black;
+    margin: 0;   /* removes the white border around the page */
+}
+html, body {
+    background: black;
+    margin: 0;
+    padding: 0;
+}
+.button-link {
+    display: inline-block; /* Allows padding and margin properties */
+    padding: 10px 20px;
+    background-color: #007BFF;
+    color: white;
+    text-decoration: none; /* Removes default anchor tag underline */
+    border-radius: 5px;
+    text-align: center;
+    cursor: pointer; /* Ensures it looks like a clickable button */
+    border: none;
+    font-size: 16px;
+}
+
+.button-link:hover {
+    background-color: #0056b3;
+}
+/* Style the modal content */
+#my-modal {
+  padding: 1.5rem;
+  border: none;
+  border-radius: 8px;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+/* Style the backdrop (overlay) */
+#my-modal::backdrop {
+  background-color: rgba(0, 0, 0, 0.5);
+  /* You can also use a gradient or blur effect */
+  /* backdrop-filter: blur(3px); */
+}
+
